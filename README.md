@@ -8,7 +8,7 @@ Code and aggregate results for a Bayesian multilevel study of whether the within
 |---|---|
 | `code/` | Scripts that build the analysis files, fit the models and summarize the results |
 | `results/` | Pooled results (`results_math.json`, `coefficients_math.csv`, `country_gaps_math.csv`) and Figures 2 to 4 |
-| `figures/` | Figures used in the manuscript |
+| `figures/` | Diagrams of the sampling process, the model and the imputation, and the country gaps |
 | `data/` | Empty. The ERCE 2019 files are not redistributed (see below) |
 
 ## Data
