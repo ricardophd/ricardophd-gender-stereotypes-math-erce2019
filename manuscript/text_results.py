@@ -20,12 +20,12 @@ def abstract(R):
     a3, a6 = _g(R, '3'), _g(R, '6')
     n3, n6 = _g(R, '3', 'M4'), _g(R, '6', 'M4')
     return (
-        "This study examines whether the mathematics gap within a school differs according to what families believe about who learns mathematics more easily, "
-        "and whether the beliefs of teachers are also associated with it. The data came from about 80,000 students in each of grades 3 and 6 who participated in "
+        "Families differ in whether they believe that girls or boys learn mathematics more easily, and this study asks how the mathematics gap within schools differs with that belief and with the beliefs of teachers. The data came from about 80,000 students in each of grades 3 and 6 who participated in "
         "ERCE 2019 in 16 Latin American countries. Bayesian two-level models used school weights, within-school centering, five plausible values and multiple imputation of missing covariates. "
         f"Among families who saw no difference, girls scored {_abs(a3['gaps']['none']['est'])} points lower than boys in grade 3 and {_abs(a6['gaps']['none']['est'])} points lower in grade 6. "
         f"Among families who believed that girls learn mathematics more easily, girls scored {_abs(a3['gaps']['girls']['est'])} and {_abs(a6['gaps']['girls']['est'])} points higher, "
         f"and among families who believed that boys do, they scored {_abs(a3['gaps']['boys']['est'])} and {_abs(a6['gaps']['boys']['est'])} points lower. "
+        f"The reversal came mainly from boys, who scored {_abs(a3['belief_effects']['boys_in_girls_families']['est'])} and {_abs(a6['belief_effects']['boys_in_girls_families']['est'])} points lower than schoolmates whose families saw no difference. "
         "A larger share of teachers who named girls was also associated with a smaller disadvantage for girls. "
         "After the family's rating of their own child was added, these differences were smaller. "
         "Because the design is cross-sectional, it cannot show whether beliefs shape mathematics achievement or reflect it."
@@ -122,6 +122,34 @@ def discussion(R):
         f"Teacher beliefs were associated with the gap in both grades, in the same direction as family beliefs, although teachers who named girls or boys were a minority and the share was measured at the school level. "
         f"Because the gap also appears among families who see no difference, a change in beliefs alone is unlikely to remove it. Classroom practices, including how teachers grade and respond to girls and boys in mathematics, are a more direct object of study {c('lavy2018', 'heyder2019')}, and the cross-national variation in gaps {c('elsequest2010', 'nosek2009')} suggests that country context matters. "
         f"Evidence from Chile and Italy also shows that gaps differ across students and settings {c('bharadwaj2016', 'contini2017')}, which agrees with the wide country-level intervals reported here."
+    )
+    p.append(
+        "These findings can be placed beside recent studies in this journal that use large assessments. Socioeconomic status has been linked to mathematics scores in the Philippines {c('piosang2026')} and to students' interest, value and confidence in the United States {c('campbell2026')}, and it was therefore included in every model here, so that the belief terms describe differences that remain after the family's socioeconomic and cultural status has been taken into account. "
+        "The finding that confidence was the strongest predictor of eighth-grade achievement in the TIMSS 2023 data from the United States {c('campbell2026')} parallels the role of the family's rating of their child's ease with mathematics in this study, which absorbed part of the belief interactions, although the rating is reported by the family and not by the student. "
+        "Girls reported lower confidence than boys in that study, and in the present data the reversal of the gap in families who name girls was driven by boys, which suggests that the influence of beliefs may not be the same for both genders and that studies of affect should report results separately by gender."
+    )
+    p.append(
+        "The family is also a channel through which attitudes toward mathematics may reach children. In a sample of students in grades 5 to 7 in Turkey, parental math anxiety was associated with achievement indirectly, through the anxiety of the child {c('aras2026')}. "
+        "A similar indirect path is compatible with the attenuation seen in M4, where part of the association of family beliefs with the gap was shared with the family's rating of their own child, but the ERCE data contain no measure of anxiety and cannot distinguish transmission from observation. "
+        "Qualitative evidence suggests that students themselves weigh gendered and racial identities against what teachers value in mathematics classes {c('jones2023')}. This view agrees with the present results at the school level, where teacher shares naming girls or boys were associated with the gap, and it suggests that classroom studies in Latin America could examine how students interpret the beliefs of adults around them."
+    )
+    p.append(
+        "The associations with teachers and schools should also be read next to evidence on teacher background and on the factors that predict mathematics scores in other regions. "
+        "Teacher characteristics were related to the scores of eighth graders in Hong Kong {c('joshi2024')}, and a nationwide study in Pakistan identified predictors at the level of the school system, the teacher, the classroom and the family {c('bhutta2026')}. "
+        "The multilevel structure used here allows the gap to vary between schools and countries, and the small share of variance in the gap between schools, together with the larger variation between countries, is consistent with the view that the gap and its association with beliefs operate mostly through the family and the country, but this study did not model country-level characteristics and cannot say which of them matter."
+    )
+    p.append("## Implications for Research and Practice")
+    p.append(
+        "For research, the results argue for treating the gender gap in mathematics as conditional on the social context, and for reporting the gap for subgroups defined by family and teacher beliefs, not only as a national average. "
+        "Items that ask about boys and girls in general can be added to national assessments at low cost, and the contrast between those items and the rating of one's own child is informative in itself. "
+        "Studies that follow the same students over time, measure the beliefs of children and teachers in the same classroom, and use items that have been tested for invariance across countries would allow stronger conclusions. "
+        "For practice, the results suggest that efforts to reach families should address beliefs about who is good at mathematics for both girls and boys, because boys in families that name girls scored lower than their schoolmates, and that teacher education can include attention to how beliefs about gender enter assessment and feedback {c('lavy2018', 'heyder2019')}. "
+        "These suggestions follow from associations and need evaluation before they are recommended as interventions."
+    )
+    p.append(
+        "The country fits add a caution about generality. The interaction for families who named girls was positive in all 16 countries in both grades, although its interval excluded zero in only 3 countries in grade 3 and 7 in grade 6, and the interaction for families who named boys was negative in 13 countries in grade 3 and 12 in grade 6, with its interval excluding zero in one country in each grade. "
+        "The direction of the association was therefore stable where the pooled estimate was precise, but the national samples were too small to support claims about individual countries, and the pooled pattern should not be read as a description of every school system. "
+        "A comparison with the reading results in the companion analysis {c('gomez2026')} would help to show which parts of the pattern are specific to mathematics."
     )
     p.append('## Limitations')
     p.append(

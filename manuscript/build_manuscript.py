@@ -13,7 +13,7 @@ RES, FIG, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(OUT, exist_ok=True)
 R = json.load(open(RES))
 D, M = R['descriptives'], R['models']
-REPO = 'https://github.com/ricardophd/gender-stereotypes-math-erce2019'
+REPO = 'https://github.com/ricardophd/ricardophd-gender-stereotypes-math-erce2019'
 
 # ---------------------------------------------------------------- tables
 NAMES = [

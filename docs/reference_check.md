@@ -15,3 +15,7 @@ No paper was read in full for this draft. Statements about the cited papers rest
 - Nosek et al. (2009), https://doi.org/10.1073/pnas.0809921106
 - Eccles and Wigfield (2020), https://doi.org/10.1016/j.cedpsych.2020.101859
 - Näslund-Hadley and Alonzo (2024), the claim that the IDB report did not analyze the two belief items rests on an automated search.
+
+## Added references from Investigations in Mathematics Learning (all six DOIs verified in Crossref, none retracted)
+
+Read at abstract level only (not read in full): Piosang 2026, Bhutta et al. 2026, Jones & Magill 2023, Aras & Bekdemir 2026, Campbell et al. 2026, Joshi 2024. Claims in the text are limited to what the abstracts state. Years follow the issue year given by Crossref (Piosang and Bhutta, vol. 18(2); Joshi, vol. 16(1)); check them against the journal pages before submission. Campbell et al. has no volume or issue yet.
