@@ -1,6 +1,6 @@
-# Gender beliefs and the primary-school mathematics gap, ERCE 2019: analysis code
+# When families say girls learn mathematics more easily, it is boys who fall behind: Beliefs and the primary-school mathematics gap in Latin America
 
-Code and aggregate results for a Bayesian multilevel study of whether the within-school gender gap in mathematics (grades 3 and 6, 16 Latin American countries) differs with the gender beliefs of families and teachers. The design, models and software follow an earlier analysis of reading achievement in the same data.
+Code and aggregate results (ERCE 2019) for a Bayesian multilevel study of whether the within-school gender gap in mathematics (grades 3 and 6, 16 Latin American countries) differs with the gender beliefs of families and teachers. The design, models and software follow an earlier analysis of reading achievement in the same data.
 
 ## Contents
 
