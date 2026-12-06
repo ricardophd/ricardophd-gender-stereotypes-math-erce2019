@@ -10,6 +10,3 @@ _work/
 !docs/*.pdf
 __pycache__/
 .cache/
-submission/
-manuscript/out/
-manuscript/*.docx

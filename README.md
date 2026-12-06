@@ -1,6 +1,6 @@
 # Gender beliefs and the primary-school mathematics gap, ERCE 2019: analysis code
 
-Code and aggregate results for a Bayesian multilevel study of whether the within-school gender gap in mathematics (grades 3 and 6, 16 Latin American countries) differs with the gender beliefs of families and teachers. The study mirrors an earlier analysis of reading with the same design, models and software.
+Code and aggregate results for a Bayesian multilevel study of whether the within-school gender gap in mathematics (grades 3 and 6, 16 Latin American countries) differs with the gender beliefs of families and teachers. The design, models and software follow an earlier analysis of reading achievement in the same data.
 
 ## Contents
 
@@ -9,8 +9,6 @@ Code and aggregate results for a Bayesian multilevel study of whether the within
 | `code/` | Scripts that build the analysis files, fit the models and summarize the results |
 | `results/` | Pooled results (`results_math.json`, `coefficients_math.csv`, `country_gaps_math.csv`) and Figures 2 to 4 |
 | `figures/` | Figures used in the manuscript |
-| `manuscript/` | Scripts that build the manuscript text, tables and cover letter from `results/` (not needed to reproduce the analysis) |
-| `docs/` | Notes on the checking of the references |
 | `data/` | Empty. The ERCE 2019 files are not redistributed (see below) |
 
 ## Data
