@@ -1,0 +1,37 @@
+grade,specification,belief,est,lo,hi
+3,complete cases,none,-4.06,-5.91,-2.21
+3,complete cases,girls,13.33,7.64,19.01
+3,complete cases,boys,-9.77,-14.47,-5.08
+3,unweighted,none,-6.0,-7.37,-4.63
+3,unweighted,girls,17.33,13.07,21.6
+3,unweighted,boys,-12.61,-15.82,-9.41
+3,diffuse priors,none,-4.51,-6.23,-2.78
+3,diffuse priors,girls,12.28,6.6,17.95
+3,diffuse priors,boys,-10.95,-15.26,-6.65
+3,tight priors,none,-4.47,-6.21,-2.72
+3,tight priors,girls,11.28,6.16,16.39
+3,tight priors,boys,-10.81,-15.1,-6.52
+3,M4 complete cases,none,-1.96,-4.04,0.12
+3,M4 complete cases,girls,5.48,-0.6,11.55
+3,M4 complete cases,boys,-3.61,-8.52,1.29
+3,"M2, plausible value 1",none,-4.64,-6.32,-2.96
+3,"M2, plausible value 1",girls,12.28,6.56,17.99
+3,"M2, plausible value 1",boys,-10.87,-15.3,-6.44
+6,complete cases,none,-7.72,-9.58,-5.85
+6,complete cases,girls,16.39,10.76,22.02
+6,complete cases,boys,-12.17,-16.52,-7.81
+6,unweighted,none,-7.57,-8.93,-6.2
+6,unweighted,girls,14.27,10.27,18.27
+6,unweighted,boys,-13.59,-16.74,-10.45
+6,diffuse priors,none,-7.49,-9.18,-5.8
+6,diffuse priors,girls,16.46,11.23,21.68
+6,diffuse priors,boys,-11.54,-15.37,-7.72
+6,tight priors,none,-7.3,-8.98,-5.62
+6,tight priors,girls,15.22,9.88,20.56
+6,tight priors,boys,-11.55,-15.39,-7.71
+6,M4 complete cases,none,-5.56,-7.54,-3.58
+6,M4 complete cases,girls,8.69,2.85,14.52
+6,M4 complete cases,boys,-4.79,-9.14,-0.44
+6,"M2, plausible value 1",none,-7.48,-9.18,-5.78
+6,"M2, plausible value 1",girls,16.31,10.83,21.79
+6,"M2, plausible value 1",boys,-11.4,-15.3,-7.5

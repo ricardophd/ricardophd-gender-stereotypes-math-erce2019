@@ -1,0 +1,15 @@
+# raw and derived microdata are not redistributed
+data/*
+!data/.gitkeep
+fits/
+_work/
+*.pkl
+*.txt
+*.zip
+*.pdf
+!docs/*.pdf
+__pycache__/
+.cache/
+submission/
+manuscript/out/
+manuscript/*.docx

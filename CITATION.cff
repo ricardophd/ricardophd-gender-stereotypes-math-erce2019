@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Gender beliefs and the primary-school mathematics gap (ERCE 2019): Analysis code and results"
+version: 1.0.0
+date-released: 2026-12-06
+authors:
+  - family-names: "Gómez Yepes"
+    given-names: "Ricardo León"
+    orcid: "https://orcid.org/0000-0002-2528-544X"
+    affiliation: "Universidad de Antioquia"
+repository-code: "https://github.com/ricardophd/gender-stereotypes-math-erce2019"
+license: MIT
